@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de Compra - Rosmar</title>
+</head>
+<body bgcolor="#f5fae0">
+
+    <header align="center">
+        <h1 style="color:#52674ecf">🛒 Formulario de Pedido</h1>
+        <p>Completa tus datos para ver el código de pago.</p>
+    </header>
+
+    <hr>
+
+    <main align="center">
+        <form>
+            <h2 style="color: #aa3da6;">DATOS DEL COMPRADOR</h2>
+            
+            <p>
+                <strong>Nombre Completo:</strong><br>
+                <input type="text" name="nombre" placeholder="Ej. Mati Pérez" required>
+            </p>
+
+            <p>
+                <strong>Correo Electrónico:</strong><br>
+                <input type="email" name="correo" placeholder="ejemplo@correo.com" required>
+            </p>
+            <p>
+                    <strong>Cantidad de Licencias:</strong><br>
+                    <input type="number" name="cantidad" min="1" value="1" style="padding: 8px;">
+                </p>
+            <p>
+                    <strong>Método de Pago:</strong><br>
+                    <select id="metodoPago" name="pago" style="padding: 8px;">
+                        <option value="qr">Pago por QR</option>
+                        <option value="Tarjeta">Tarjeta</option>
+                    </select>
+                </p>
+
+            <details>
+                <summary style="background-color: #52674ecf; color: white; padding: 10px 20px; display: inline-block; border-radius: 10px; cursor: pointer; font-weight: bold; list-style: none;">
+                    ENVIAR PEDIDO Y VER PAGO
+                </summary>
+                
+                <div align="center">
+                    <br>
+                    <h3 style="color: #aa3da6;">¡Gracias por tu pedido!</h3>
+                    <p>Escanea este código QR para completar el proceso:</p>
+                    
+                    <img src="QR.jpeg" width="200" alt="Código QR de Pago">
+                    
+                </div>
+            </details>
+
+            <br><br>
+            <a href="index.html">← Cancelar y volver a la tienda</a>
+        </form>
+    </main>
+
+</body>
+</html>
